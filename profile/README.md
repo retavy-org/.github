@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <b>Clear, transparent activity insights for distributed teams.</b><br>
-  A calm operational workspace for Windows, macOS, and Linux.
+  <b>Cybersecurity for the AI era.</b><br>
+  See and control the AI tools, credentials, and devices on every company computer, openly.
 </p>
 
 <p align="center">
@@ -18,18 +18,23 @@
 
 ---
 
+### Our mission
+
+Keep company data safe on every work computer in the AI era. AI apps, CLIs, editor extensions, and MCP servers now sit next to company code, files, and credentials, and one careless setting or leaked token can expose a whole company. Retavy helps IT and security teams see what is on each computer, control it, and keep an honest activity record for security and audit, while employees always know what is collected.
+
 ### What Retavy does
 
-- **Activity tracking** that follows each person's work timer: working, in a meeting, on break, or clocked out.
-- **Application usage** showing where time goes, by app and by day.
-- **Screenshots**, only when your organization's monitoring settings turn them on, and visible only to the roles you choose.
-- **Reports** in PDF, CSV, and XLSX, on demand or on a schedule.
-- **Microsoft Entra ID sign-in** for admins and employees.
+- **AI tools inventory**: AI apps, CLIs, editor extensions, and MCP servers on each computer, risky settings such as permission bypass, and whether each tool uses a company or personal account.
+- **Credential findings**: where credentials sit on a computer, so IT can rotate them and move them to a vault. Secret values are never collected.
+- **Approved AI tools and drift alerts**: keep an approved list, see what is not on it, and review changes in the admin portal.
+- **Managed Claude Code config and device commands**: push an approved config, lock a lost computer, block USB storage.
+- **Activity record for security and audit**: work timer states, application usage, and screenshots redacted on the device before upload, only when your organization turns them on.
+- **Microsoft Entra ID sign-in**, role-based access, an audit log, and CSV exports, on Windows, macOS, and Linux.
 
 ### What we believe
 
-Monitoring is observation, not judgment. Retavy shows what happened, never a score of who worked hard. Employees can always see what is collected, and missing data is never shown as zero.
+Security and privacy go together. Retavy records what happened on company computers for security and audit, never a score of who worked hard. There is no hidden mode and no keylogging, and employees can always see what is collected.
 
 ### Security
 
-Found a vulnerability? Please email [security@retavy.ai](mailto:security@retavy.ai) instead of opening an issue. See our [security policy](https://github.com/retavy-org/.github/blob/main/SECURITY.md).
+Found a vulnerability? Please email [security@retavy.ai](mailto:security@retavy.ai) instead of opening an issue. See our [security policy](https://github.com/retavy-org/.github/blob/develop/SECURITY.md).
